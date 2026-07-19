@@ -2,9 +2,9 @@
 
 ## About Me
 
-I'm a BS Information Technology student with a strong interest in full-stack web development. I enjoy building scalable web applications and continuously improving my skills in modern JavaScript technologies.
+I'm a BS Information Technology student with a strong interest in full-stack web development. I enjoy designing and developing modern web applications while continuously improving my skills in software engineering and problem solving.
 
-I'm currently focused on the MERN stack and expanding my knowledge of backend development, APIs, databases, and software engineering best practices.
+Currently, I'm focused on the MERN stack and building projects that strengthen my frontend and backend development experience.
 
 ## Tech Stack
 
@@ -18,16 +18,16 @@ I'm currently focused on the MERN stack and expanding my knowledge of backend de
 ### Backend
 - Node.js
 - Express.js
-- REST APIs
+- RESTful APIs
 
 ### Database
 - MongoDB
 - Mongoose
 
-### Tools
+### Tools & Technologies
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
 - Postman
 
 ## Currently Learning
@@ -42,12 +42,16 @@ I'm currently focused on the MERN stack and expanding my knowledge of backend de
 
 - Build production-ready full-stack applications
 - Contribute to open-source projects
-- Continue improving problem-solving and software development skills
+- Continuously improve as a software developer
 
-## Connect
+## Contact
 
-- GitHub: https://github.com/sufyanasghar231111-a11y
+📧 **Email:** sufyanasghar231111@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/sufyan-asghar-899956360/
+
+🐙 **GitHub:** https://github.com/sufyanasghar231111-a11y
 
 ---
 
-*"Keep learning. Keep building. Keep improving."*
+> *"Always learning, always building."*
