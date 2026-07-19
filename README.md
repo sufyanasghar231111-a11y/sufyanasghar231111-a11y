@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Sufyan Asghar 👋
 
-<!--
-**sufyanasghar231111-a11y/sufyanasghar231111-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a BS Information Technology student with a strong interest in full-stack web development. I enjoy building scalable web applications and continuously improving my skills in modern JavaScript technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently focused on the MERN stack and expanding my knowledge of backend development, APIs, databases, and software engineering best practices.
+
+## Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+
+### Database
+- MongoDB
+- Mongoose
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+
+## Currently Learning
+
+- Advanced React
+- Backend Architecture
+- Authentication & Authorization
+- Performance Optimization
+- Deployment
+
+## Goals
+
+- Build production-ready full-stack applications
+- Contribute to open-source projects
+- Continue improving problem-solving and software development skills
+
+## Connect
+
+- GitHub: https://github.com/sufyanasghar231111-a11y
+
+---
+
+*"Keep learning. Keep building. Keep improving."*
